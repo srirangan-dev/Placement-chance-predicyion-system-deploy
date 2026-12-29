@@ -25,7 +25,6 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
     margin: 0 0 8px 0; line-height: 1.15;
 }
 
-
 .hero-sub { font-size: 0.95rem; color: #94a3b8; font-weight: 300; margin: 0 0 18px 0; }
 .hero-badges { display: flex; gap: 10px; flex-wrap: wrap; }
 .badge { border-radius: 20px; padding: 4px 14px; font-size: 0.75rem; font-weight: 500; }
@@ -47,11 +46,15 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
     border: 1px solid rgba(167,139,250,0.35); border-radius: 18px;
     padding: 36px; text-align: center; margin-bottom: 24px;
 }
+
+
 .score-big {
     font-family: 'Syne', sans-serif; font-size: 4rem; font-weight: 800;
     background: linear-gradient(90deg, #a78bfa, #f472b6);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1;
 }
+
+
 .score-label { font-size: 0.9rem; color: #64748b; margin-top: 8px; text-transform: uppercase; letter-spacing: 0.08em; }
 .grade-badge { display: inline-block; margin-top: 14px; padding: 6px 22px; border-radius: 20px; font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; }
 .metric-tile { background: #15151f; border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; padding: 18px; text-align: center; }
